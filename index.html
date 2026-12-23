@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — Potaru Mobile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-soft: #64748b;
+      --border: #e2e8f0;
+      --brand-red: #c62828;
+      --brand-red-soft: #fef2f2;
+      --brand-yellow: #f59e0b;
+      --brand-yellow-soft: #fffbeb;
+      --radius: 16px;
+      --shadow: 0 4px 20px -6px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .topbar {
+      height: 5px;
+      background: linear-gradient(90deg, var(--brand-red) 0%, var(--brand-yellow) 100%);
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .badge-red {
+      background: var(--brand-red-soft);
+      color: var(--brand-red);
+      border: 1px solid #fecaca;
+    }
+
+    .badge-yellow {
+      background: var(--brand-yellow-soft);
+      color: #b45309;
+      border: 1px solid #fde68a;
+    }
+
+    .badge-neutral {
+      background: #f1f5f9;
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .meta-item strong {
+      display: block;
+      color: var(--text-soft);
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    .meta-item span {
+      color: var(--text);
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 24px;
+      margin-bottom: 24px;
+    }
+
+    .toc-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-soft);
+      margin-bottom: 10px;
+    }
+
+    .toc-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .toc-links a {
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      transition: all 0.15s ease;
+    }
+
+    .toc-links a:hover {
+      color: var(--brand-red);
+      border-color: #fca5a5;
+      background: var(--brand-red-soft);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 20px;
+    }
+
+    section.card h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .sec-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--brand-red-soft);
+      color: var(--brand-red);
+      font-size: 13px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    section.card p {
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    section.card p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 12px;
+      color: var(--text-muted);
+    }
+
+    ul li {
+      margin-bottom: 8px;
+    }
+
+    ul li strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .callout {
+      background: var(--brand-yellow-soft);
+      border-left: 4px solid var(--brand-yellow);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: #78350f;
+      margin: 14px 0;
+    }
+
+    .callout-red {
+      background: var(--brand-red-soft);
+      border-left: 4px solid var(--brand-red);
+      border-radius: 8px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: #7f1d1d;
+      margin: 14px 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 560px;
+    }
+
+    th,
+    td {
+      text-align: left;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: #f8fafc;
+      font-weight: 700;
+      color: var(--text);
+      font-size: 13px;
+    }
+
+    td {
+      color: var(--text-muted);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      background: #f1f5f9;
+      color: #334155;
+      padding: 2px 6px;
+      border-radius: 5px;
+      word-break: break-word;
+    }
+
+    .contact-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-top: 12px;
+    }
+
+    .contact-box p {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .contact-box p.muted {
+      color: var(--text-muted);
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-soft);
+      margin-top: 32px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 20px 14px 48px;
+      }
+
+      header.hero,
+      section.card {
+        padding: 22px 18px;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+
+      .topbar,
+      nav.toc {
+        display: none;
+      }
+
+      header.hero,
+      section.card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar"></div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge badge-red">Kebijakan Privasi</span>
+        <span class="badge badge-yellow">Aplikasi Internal Perusahaan</span>
+        <span class="badge badge-neutral">Android</span>
+      </div>
+      <h1>Kebijakan Privasi Potaru Mobile</h1>
+      <p class="subtitle">
+        Dokumen ini menjelaskan bagaimana <strong>PT Seino Indomobil Logistics</strong> mengumpulkan,
+        menggunakan, menyimpan, dan melindungi informasi Anda saat menggunakan aplikasi
+        <strong>Potaru Mobile</strong> (<em>Portal for all PT Seino Indomobil Logistics applications</em>).
+      </p>
+      <div class="meta-grid">
+        <div class="meta-item">
+          <strong>Nama Aplikasi</strong>
+          <span>Potaru Mobile</span>
+        </div>
+        <div class="meta-item">
+          <strong>Pengelola</strong>
+          <span>PT Seino Indomobil Logistics</span>
+        </div>
+        <div class="meta-item">
+          <strong>Terakhir Diperbarui</strong>
+          <span>23 Desember 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Daftar Isi">
+      <div class="toc-title">Daftar Isi</div>
+      <div class="toc-links">
+        <a href="#ruang-lingkup">Ruang Lingkup</a>
+        <a href="#data-dikumpulkan">Data yang Dikumpulkan</a>
+        <a href="#penggunaan-data">Penggunaan Data</a>
+        <a href="#izin-perangkat">Izin Perangkat</a>
+        <a href="#pihak-ketiga">Layanan Pihak Ketiga</a>
+        <a href="#penyimpanan">Penyimpanan &amp; Keamanan</a>
+        <a href="#retensi">Retensi &amp; Penghapusan</a>
+        <a href="#anak">Privasi Anak</a>
+        <a href="#perubahan">Perubahan</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </nav>
+
+    <section class="card" id="ruang-lingkup">
+      <h2><span class="sec-num">1</span> Ruang Lingkup &amp; Fitur Aplikasi</h2>
+      <p>
+        <strong>Potaru Mobile</strong> adalah portal terpadu aplikasi operasional internal milik
+        <strong>PT Seino Indomobil Logistics</strong> yang menyatukan berbagai kebutuhan kerja
+        dalam satu platform:
+      </p>
+      <ul>
+        <li><strong>Digital Signature:</strong> Penandatanganan dan persetujuan dokumen penting secara aman dan cepat langsung dari perangkat.</li>
+        <li><strong>Assignment:</strong> Pemantauan penugasan serta kinerja mitra kerja secara <em>real-time</em> dan efisien.</li>
+        <li><strong>Checklist Unit Kendaraan:</strong> Pencatatan inspeksi kondisi fisik dan fungsional unit kendaraan, odometer, catatan, foto bukti unit/dokumen, serta alur serah terima (User, Driver, dan Workshop).</li>
+        <li><strong>Notifikasi Cepat:</strong> Pemberitahuan pembaruan operasional, persetujuan, informasi penting, dan status sinkronisasi data seketika.</li>
+      </ul>
+      <div class="callout">
+        Aplikasi ini ditujukan khusus bagi karyawan, tim bengkel
+        (<em>workshop</em>), dan mitra operasional yang berwenang di lingkungan
+        PT Seino Indomobil Logistics.
+      </div>
+    </section>
+
+    <section class="card" id="data-dikumpulkan">
+      <h2><span class="sec-num">2</span> Data yang Kami Kumpulkan</h2>
+      <p>
+        Untuk menjalankan seluruh fitur portal operasional secara akurat, Potaru Mobile dapat
+        memproses kategori data berikut:
+      </p>
+      <ul>
+        <li>
+          <strong>Data Identitas &amp; Akun:</strong> Nomor Induk Karyawan (NIK), nama lengkap,
+          kode/nama proyek, serta data pengemudi terkait (nomor dan nama driver) untuk autentikasi,
+          fitur <em>Assignment</em>, dan persetujuan serah terima.
+        </li>
+        <li>
+          <strong>Data Tanda Tangan &amp; Dokumen (Digital Signature):</strong> Data persetujuan,
+          citra atau catatan tanda tangan digital, serta dokumen PDF yang ditinjau, ditandatangani,
+          diunduh, atau disimpan oleh pengguna.
+        </li>
+        <li>
+          <strong>Data Checklist Unit Kendaraan:</strong> Nomor dan nama unit kendaraan, angka
+          odometer (kilometer), status kondisi fisik dan fungsional, jumlah kelengkapan
+          (<em>qty</em>), komentar pemeriksaan, waktu inspeksi, serta informasi pihak penyerah dan
+          penerima.
+        </li>
+        <li>
+          <strong>Foto &amp; File Media:</strong> Foto bukti kondisi unit kendaraan dan foto
+          dokumen pendukung yang diambil melalui kamera atau dipilih dari penyimpanan perangkat.
+        </li>
+        <li>
+          <strong>Data Lokasi (Presisi &amp; Latar Belakang):</strong> Informasi koordinat lokasi
+          GPS yang presisi maupun perkiraan, lokasi terakhir unit kendaraan, nama perangkat GPS, dan
+          waktu pembaruan lokasi untuk mendukung fitur <em>Assignment</em>, pencatatan posisi
+          inspeksi, dan visualisasi peta armada.
+        </li>
+        <li>
+          <strong>Data Autentikasi Biometrik (Lokal):</strong> Status hasil verifikasi biometrik
+          (sidik jari/wajah) dari sistem operasi Android untuk mempercepat akses aman ke aplikasi
+          dan dokumen. Aplikasi <strong>tidak</strong> mengambil, menyimpan, atau mengirimkan data
+          biometrik mentah ke server perusahaan.
+        </li>
+        <li>
+          <strong>Informasi Perangkat, Notifikasi &amp; Diagnostik:</strong> Pengenal perangkat
+          (<em>device ID</em>), token notifikasi perangkat, riwayat notifikasi masuk beserta status
+          baca, informasi koneksi jaringan, model/versi OS, serta laporan gangguan
+          (<em>crash log</em>).
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="penggunaan-data">
+      <h2><span class="sec-num">3</span> Tujuan Penggunaan Data</h2>
+      <p>Data yang diproses hanya digunakan untuk kepentingan operasional internal perusahaan:</p>
+      <ul>
+        <li>Memverifikasi identitas pengguna (termasuk verifikasi biometrik lokal di perangkat) serta menjaga keamanan akses portal dan persetujuan <em>Digital Signature</em>.</li>
+        <li>Mengelola dan memantau penugasan serta kinerja mitra kerja secara <em>real-time</em> melalui fitur <em>Assignment</em>.</li>
+        <li>Mencatat, memvalidasi, dan mengarsipkan hasil pengecekan unit kendaraan (<em>checklist</em>) beserta foto dan dokumen pendukungnya.</li>
+        <li>Menyimpan draf dan antrean sinkronisasi lokal ketika perangkat berada di area dengan koneksi jaringan terbatas.</li>
+        <li>Menampilkan dan mengunduh dokumen operasional berbentuk PDF ke perangkat atas permintaan pengguna.</li>
+        <li>Mengirimkan pemberitahuan cepat terkait tugas operasional, persetujuan, dan status sinkronisasi data.</li>
+        <li>Mendiagnosis gangguan teknis, memperbaiki <em>bug</em>, serta meningkatkan stabilitas dan keamanan aplikasi.</li>
+      </ul>
+      <p>
+        Kami <strong>tidak menjual, menyewakan, atau menggunakan data Anda untuk keperluan iklan
+        komersial</strong> kepada pihak ketiga mana pun.
+      </p>
+    </section>
+
+    <section class="card" id="izin-perangkat">
+      <h2><span class="sec-num">4</span> Izin Perangkat yang Digunakan</h2>
+      <p>
+        Berikut daftar izin Android yang tercantum pada <strong>Potaru Mobile</strong> beserta
+        fungsinya:
+      </p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Izin Android</th>
+              <th>Kegunaan dalam Potaru Mobile</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+              <td>Menghubungkan aplikasi ke server internal PT Seino Indomobil Logistics untuk fitur portal, <em>Digital Signature</em>, <em>Assignment</em>, sinkronisasi checklist, unduh PDF, serta pengecekan ketersediaan koneksi jaringan.</td>
+            </tr>
+            <tr>
+              <td><code>CAMERA</code></td>
+              <td>Mengambil foto bukti kondisi unit kendaraan dan dokumen pendukung secara langsung saat mengisi formulir checklist atau serah terima.</td>
+            </tr>
+            <tr>
+              <td><code>READ_EXTERNAL_STORAGE</code></td>
+              <td>Membaca file gambar atau dokumen yang dipilih pengguna dari penyimpanan perangkat pada versi Android terdahulu (Android 12 ke bawah) untuk diunggah ke dalam checklist atau dokumen. Untuk penyimpanan PDF pada versi Android modern digunakan dialog sistem (<em>Storage Access Framework</em>).</td>
+            </tr>
+            <tr>
+              <td><code>USE_BIOMETRIC</code></td>
+              <td>Menyediakan autentikasi cepat dan aman menggunakan fitur biometrik bawaan perangkat (seperti sidik jari) saat mengakses portal atau menyetujui dokumen. Pemrosesan biometrik dilakukan sepenuhnya oleh sistem operasi perangkat.</td>
+            </tr>
+            <tr>
+              <td><code>ACCESS_FINE_LOCATION</code> &amp; <code>ACCESS_COARSE_LOCATION</code></td>
+              <td>Memperoleh lokasi presisi maupun perkiraan untuk pencatatan lokasi unit kendaraan, konteks inspeksi checklist, pemantauan penugasan <em>Assignment</em>, dan visualisasi peta.</td>
+            </tr>
+            <tr>
+              <td><code>FOREGROUND_SERVICE</code></td>
+              <td>Menjalankan layanan latar depan secara stabil (dengan indikator notifikasi sistem) untuk proses operasional aktif yang memerlukan kelangsungan, seperti pelacakan tugas atau sinkronisasi data.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td>Menampilkan notifikasi cepat terkait penugasan, persetujuan dokumen, informasi penting perusahaan, dan status sinkronisasi data pada perangkat Android 13 ke atas.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card" id="pihak-ketiga">
+      <h2><span class="sec-num">5</span> Layanan Pihak Ketiga</h2>
+      <p>
+        Potaru Mobile memanfaatkan beberapa layanan pihak ketiga guna mendukung notifikasi, pemetaan,
+        dan pemantauan stabilitas aplikasi:
+      </p>
+      <ul>
+        <li>
+          <strong>Google Firebase (Cloud Messaging, Crashlytics, Remote Config):</strong> Untuk
+          pengiriman notifikasi cepat, pelaporan gangguan/<em>crash</em> guna perbaikan <em>bug</em>,
+          dan pengelolaan konfigurasi aplikasi.
+        </li>
+        <li>
+          <strong>Mapbox:</strong> Untuk menampilkan peta dan visualisasi lokasi operasional armada
+          di dalam aplikasi.
+        </li>
+      </ul>
+      <p>
+        Masing-masing layanan tersebut beroperasi sesuai kebijakan privasi resmi penyedianya
+        (Google Firebase dan Mapbox).
+      </p>
+    </section>
+
+    <section class="card" id="penyimpanan">
+      <h2><span class="sec-num">6</span> Penyimpanan, Sinkronisasi Offline &amp; Keamanan</h2>
+      <ul>
+        <li>
+          <strong>Penyimpanan Lokal di Perangkat:</strong> Riwayat notifikasi, preferensi lokal,
+          serta draf/antrean data checklist (termasuk gambar terkompresi dalam format ZIP) disimpan
+          sementara pada basis data lokal perangkat (ObjectBox dan SharedPreferences) agar pekerjaan
+          tetap dapat dilanjutkan saat koneksi terbatas.
+        </li>
+        <li>
+          <strong>Transmisi ke Server Perusahaan:</strong> Data operasional diteruskan ke sistem
+          backend internal PT Seino Indomobil Logistics melalui koneksi jaringan yang terlindungi
+          dan dibatasi hanya bagi pengguna yang terotorisasi.
+        </li>
+        <li>
+          <strong>Perlindungan Akses &amp; Biometrik:</strong> Akses dilengkapi kontrol autentikasi
+          perangkat (termasuk opsi biometrik lokal melalui Android Biometric API) serta langkah
+          teknis dan administratif yang wajar sesuai peraturan perundang-undangan pelindungan data
+          pribadi di Republik Indonesia.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="retensi">
+      <h2><span class="sec-num">7</span> Retensi &amp; Penghapusan Data</h2>
+      <p>
+        Data operasional logistik, catatan <em>Assignment</em>, arsip <em>Digital Signature</em>,
+        dan hasil <em>Checklist Unit Kendaraan</em> disimpan sesuai kebijakan retensi internal serta
+        kebutuhan audit PT Seino Indomobil Logistics.
+      </p>
+      <ul>
+        <li>
+          <strong>Data Lokal di Perangkat:</strong> Dapat dihapus kapan saja melalui menu
+          <em>Hapus Data / Clear Storage</em> di pengaturan perangkat atau dengan mencopot
+          pemasangan (<em>uninstall</em>) aplikasi.
+        </li>
+        <li>
+          <strong>Data Akun &amp; Server:</strong> Permintaan pembaruan, penonaktifan akun, atau
+          penghapusan data pribadi yang tersimpan di server perusahaan dapat diajukan melalui
+          Departemen Information Systems and Technology (IST) atau unit terkait PT Seino Indomobil
+          Logistics sesuai prosedur internal.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card" id="anak">
+      <h2><span class="sec-num">8</span> Privasi Anak-Anak</h2>
+      <p>
+        Potaru Mobile adalah aplikasi operasional kerja internal perusahaan dan tidak ditujukan bagi
+        pengguna di bawah usia 18 tahun maupun anak-anak. Kami tidak secara sengaja mengumpulkan
+        data pribadi anak-anak melalui aplikasi ini.
+      </p>
+    </section>
+
+    <section class="card" id="perubahan">
+      <h2><span class="sec-num">9</span> Perubahan Kebijakan Privasi</h2>
+      <p>
+        Kebijakan Privasi ini dapat diperbarui sewaktu-waktu seiring penambahan fitur, perubahan
+        izin perangkat, atau penyesuaian kebijakan platform dan regulasi yang berlaku. Perubahan
+        terakhir selalu ditandai pada bagian <strong>Terakhir Diperbarui</strong> di bagian atas
+        halaman ini.
+      </p>
+    </section>
+
+    <section class="card" id="kontak">
+      <h2><span class="sec-num">10</span> Hubungi Kami</h2>
+      <p>
+        Jika Anda memiliki pertanyaan, masukan, atau permintaan terkait privasi dan pengelolaan data
+        pada aplikasi <strong>Potaru Mobile</strong>, silakan hubungi:
+      </p>
+      <div class="contact-box">
+        <p><strong>PT Seino Indomobil Logistics</strong></p>
+        <p class="muted">Departemen Information Systems and Technology (IST)</p>
+        <p class="muted">Pengelola Aplikasi: Potaru Mobile</p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 PT Seino Indomobil Logistics. Hak cipta dilindungi.
+    </footer>
+  </main>
+</body>
+</html>
